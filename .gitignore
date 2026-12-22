@@ -1,0 +1,21 @@
+
+# Datos originales y procesados
+data/raw/
+data/processed/
+
+# Modelos entrenados
+saved_models/
+*.pkl
+
+# Archivos comprimidos
+*.zip
+
+# Archivos temporales
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Configuración local
+.vscode/
+.venv/
